@@ -2,13 +2,6 @@
     "debug": "BOT",
     "apps": [
         {
-            "id": "com.tv.optimizadorram",
-            "url": "https://www.dropbox.com/scl/fi/lxlgbeppgfx3nbm5cpcqw/Optimizador-de-Ram_2.1.apk?rlkey=di7mm6dssc1pllwvitq8klghk&dl=1",
-            "name": "Optimizador de Ram",
-            "version": "2.1",
-            "pinned": false
-        },
-        {
             "id": "com.protectstar.microguardfree",
             "url": "https://www.dropbox.com/scl/fi/g35iyv71o8hblc9cuh8eh/Micro-Guard_6.5.apk?rlkey=14xpqidppzvat9nb5vwo4n0pj&dl=1",
             "name": "Micro Guard",
@@ -163,13 +156,6 @@
             "pinned": false
         },
         {
-            "id": "com.tv.adsentinel",
-            "url": "https://www.dropbox.com/scl/fi/3b3z2un88tn0io4vi3m1v/AdSentinel_2.5.apk?rlkey=gsjlo33590kzs6yd0esi9rle3&dl=1",
-            "name": "AdSentinel",
-            "version": "2.5",
-            "pinned": false
-        },
-        {
             "id": "com.tv.apkstore",
             "url": "https://www.dropbox.com/scl/fi/v1p92fpdvzy8rkn90v9vo/Apk-Store_2.15.apk?rlkey=utz68jbpcmtpsyxj30xe8a6mz&dl=1",
             "name": "Apk Store",
@@ -198,31 +184,10 @@
             "pinned": false
         },
         {
-            "id": "hiddencamdetector.futureapps.com.hiddencamdetectoradsfree",
-            "url": "https://www.dropbox.com/scl/fi/pd42vlwatoh4nfkn21euj/Hidden-Camera-Detector-Gold_23.apk?rlkey=uxubfer152y7wvtfi4vjwjfgp&dl=1",
-            "name": "Hidden Camera Detector",
-            "version": "23",
-            "pinned": false
-        },
-        {
             "id": "com.truecaller",
             "url": "https://www.dropbox.com/scl/fi/uzj4v04n1jq45udwufunf/Truecaller_26.32.7.apk?rlkey=uuxanm16xr6alnfba57eajenr&dl=1",
             "name": "Truecaller",
             "version": "26.32.7",
-            "pinned": false
-        },
-        {
-            "id": "com.dreamstudio.naturesounds",
-            "url": "https://www.dropbox.com/scl/fi/xsxkjjhw2dh0zb3izjtup/Nature-Sounds_18.4.apk?rlkey=5h5ds14q60do4gp3p6kajmatr&dl=1",
-            "name": "Nature Sounds",
-            "version": "18.4",
-            "pinned": false
-        },
-        {
-            "id": "com.spotify.music",
-            "url": "https://www.dropbox.com/scl/fi/ouiuj97s9mfrj1jsp65ab/Spotify_9.1.60.1970.apk?rlkey=qzepsdu304jzm8imrvo9yr5n0&dl=1",
-            "name": "Spotify",
-            "version": "9.1.60.1970",
             "pinned": false
         },
         {
